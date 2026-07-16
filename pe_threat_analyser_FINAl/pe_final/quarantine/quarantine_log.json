@@ -1,0 +1,26 @@
+{
+  "quarantined": [
+    {
+      "original_path": "C:/Users/ndais/Desktop/CNS/3.1/Project3.1/pe_threat_analyser_COMPLETE/pe_final/test_samples/spyware_sample.exe",
+      "original_name": "spyware_sample.exe",
+      "quarantine_path": "c:\\Users\\ndais\\Desktop\\CNS\\3.1\\Project3.1\\pe_threat_analyser_COMPLETE\\pe_final\\quarantine\\spyware_sample.exe.73pts.20260716_120211.quarantined",
+      "sha256": "fab378b4de2984eff7753df40acbbf97fbd15d3cccf9081b3affe8a5347728ed",
+      "verdict": "LIKELY MALICIOUS",
+      "score": 73,
+      "quarantined_at": "2026-07-16T12:02:12.013607",
+      "platform": "Windows",
+      "restored": false
+    },
+    {
+      "original_path": "C:/Users/ndais/Desktop/CNS/3.1/Project3.1/pe_threat_analyser_COMPLETE/pe_final/test_samples/dropper_sample.exe",
+      "original_name": "dropper_sample.exe",
+      "quarantine_path": "c:\\Users\\ndais\\Desktop\\CNS\\3.1\\Project3.1\\pe_threat_analyser_COMPLETE\\pe_final\\quarantine\\dropper_sample.exe.40pts.20260716_120429.quarantined",
+      "sha256": "159d3d1e5214c44fa12d073504649db4ccf5c99cfd9861039637c2982ddb95f2",
+      "verdict": "SUSPICIOUS",
+      "score": 40,
+      "quarantined_at": "2026-07-16T12:04:29.373007",
+      "platform": "Windows",
+      "restored": false
+    }
+  ]
+}

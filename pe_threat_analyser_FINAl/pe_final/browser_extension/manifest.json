@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PE Threat Checker",
+  "version": "1.0",
+  "description": "Checks downloaded executable files against VirusTotal. Companion to PE Threat Analyser.",
+  "permissions": ["downloads", "notifications", "storage"],
+  "host_permissions": ["https://www.virustotal.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16":  "icons/icon16.png",
+      "48":  "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
